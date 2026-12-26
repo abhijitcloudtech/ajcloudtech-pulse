@@ -5,6 +5,10 @@ layout: "admin"
 ### Daily Generation Status
 | Date | Topic | Title | Model | Status |
 |---|---|---|---|---|
+| 2026-12-26 | Mathematics | Mathematics Update | `None` | ❌ Failed |
+| 2026-12-26 | HR Trends | HR Trends Update | `None` | ❌ Failed |
+| 2026-12-26 | Chemistry | Chemistry Update | `None` | ❌ Failed |
+| 2026-12-26 | Science | Science Update | `None` | ❌ Failed |
 | 2026-12-25 | Mathematics | Mathematics Update | `None` | ❌ Failed |
 | 2026-12-25 | HR Trends | HR Trends Update | `None` | ❌ Failed |
 | 2026-12-25 | Chemistry | Chemistry Update | `None` | ❌ Failed |
@@ -21,7 +25,3 @@ layout: "admin"
 | 2026-12-21 | HR Trends | HR Trends Update | `None` | ❌ Failed |
 | 2026-12-21 | Chemistry | Chemistry Update | `None` | ❌ Failed |
 | 2026-12-21 | Science | Science Update | `None` | ❌ Failed |
-| 2026-12-20 | Mathematics | Mathematics Update | `None` | ❌ Failed |
-| 2026-12-20 | HR Trends | HR Trends Update | `None` | ❌ Failed |
-| 2026-12-20 | Chemistry | Chemistry Update | `None` | ❌ Failed |
-| 2026-12-20 | Science | Science Update | `None` | ❌ Failed |
